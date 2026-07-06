@@ -4,7 +4,6 @@ A Convolutional Neural Netowork built from scratch created using only Numpy. Tes
 This project was built to learn the basis of CNN without using frameworks such as PyTorch or TensorFlow.
 
 ## Features
-The implentation features:
 
 - Convolutional layer (Conv2D)
 - ReLU activation
